@@ -1,0 +1,240 @@
+/* Общие настройки внутренних страниц */
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #e9eef2;
+  color: #222222;
+}
+
+.container {
+  width: 900px;
+  margin: 0 auto;
+}
+
+/* Шапка */
+header {
+  background-color: #1a3c5e;
+  color: #ffffff;
+  border-bottom: 4px solid #3b6e9c;
+  padding: 15px 0 0 0;
+}
+
+header h1 {
+  margin: 0 0 12px 0;
+  font-size: 26px;
+}
+
+/* Навигация */
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav li {
+  display: inline-block;
+  margin-right: 4px;
+}
+
+nav a:link,
+nav a:visited {
+  display: inline-block;
+  color: #e0e8f0;
+  text-decoration: none;
+  font-size: 15px;
+  padding: 8px 16px;
+  background-color: #244f7a;
+}
+
+nav a:hover {
+  background-color: #3b6e9c;
+  color: #ffffff;
+}
+
+nav a.active {
+  background-color: #e9eef2;
+  color: #1a3c5e;
+  font-weight: bold;
+}
+
+/* Основной блок контента */
+#content {
+  width: 850px;
+  margin: 25px auto;
+  background-color: #ffffff;
+  border: 1px solid #b8c4d0;
+  padding: 25px;
+}
+
+#content h2 {
+  margin-top: 0;
+  color: #1a3c5e;
+  border-bottom: 2px solid #e9eef2;
+  padding-bottom: 8px;
+}
+
+#content a:link {
+  color: #1a3c5e;
+}
+
+#content a:visited {
+  color: #122a42;
+}
+
+#content a:hover {
+  color: #3b6e9c;
+}
+
+/* Таблица тарифов */
+.tariffs-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  font-size: 14px;
+}
+
+.tariffs-table th,
+.tariffs-table td {
+  border: 1px solid #b8c4d0;
+  padding: 10px 12px;
+  text-align: left;
+}
+
+.tariffs-table th {
+  background-color: #1a3c5e;
+  color: #ffffff;
+}
+
+.tariffs-table tr:nth-child(even) {
+  background-color: #f4f7fa;
+}
+
+.note-block {
+  background-color: #f4f7fa;
+  border-left: 4px solid #3b6e9c;
+  padding: 12px 15px;
+  margin-bottom: 20px;
+}
+
+.note-block h3 {
+  margin: 0 0 6px 0;
+  font-size: 16px;
+  color: #1a3c5e;
+}
+
+.note-block p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.bottom-link {
+  font-size: 15px;
+  margin-bottom: 0;
+}
+
+/* Форма */
+#account-form fieldset {
+  border: 1px solid #b8c4d0;
+  padding: 15px 20px;
+  margin-bottom: 20px;
+  background-color: #fafcfd;
+}
+
+#account-form legend {
+  font-weight: bold;
+  color: #1a3c5e;
+  padding: 0 6px;
+}
+
+.form-row {
+  margin-bottom: 14px;
+}
+
+.form-row label,
+.form-label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 5px;
+  font-size: 14px;
+}
+
+.form-row .inline-label {
+  display: inline-block;
+  font-weight: normal;
+  margin-right: 15px;
+}
+
+#account-form input[type="text"],
+#account-form input[type="tel"],
+#account-form input[type="email"],
+#account-form select,
+#account-form textarea {
+  width: 100%;
+  padding: 7px;
+  font-size: 14px;
+  border: 1px solid #9aa8b6;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+#submit-btn {
+  background-color: #1a3c5e;
+  color: #ffffff;
+  border: none;
+  padding: 11px 24px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#submit-btn:hover {
+  background-color: #2b5a87;
+}
+
+/* Страница контактов */
+.contact-section {
+  background-color: #f8fafc;
+  border: 1px solid #d0d8e0;
+  padding: 15px 20px;
+  margin-bottom: 18px;
+}
+
+.contact-section h3 {
+  margin-top: 0;
+  color: #1a3c5e;
+}
+
+.contact-section ul {
+  padding-left: 20px;
+  line-height: 1.6;
+  margin-bottom: 0;
+}
+
+.bold-text {
+  font-weight: bold;
+}
+
+#phone-number {
+  color: #1a3c5e;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+/* Подвал */
+footer {
+  background-color: #2c3e50;
+  color: #cccccc;
+  text-align: center;
+  padding: 15px;
+  margin-top: auto;
+  font-size: 13px;
+}
+
+footer p {
+  margin: 0;
+}
