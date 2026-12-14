@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>Открыть счет - Банк «Север»</title>
+  <link rel="stylesheet" type="text/css" href="styles/pages.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Банк «Север»</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="accounts.html">Счета</a></li>
+          <li><a href="open-account.html" class="active">Открыть счет</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <h2>Заявка на открытие клиентского счета</h2>
+    <p>Заполните анкету. После отправки заявки наш специалист свяжется с вами по телефону.</p>
+
+    <form id="account-form" action="#" method="post">
+      <fieldset>
+        <legend>Параметры счета</legend>
+
+        <div class="form-row">
+          <label for="account-select">Тип счета:</label>
+          <select id="account-select" name="account_type">
+            <option value="basic">Базовый (0 руб./мес.)</option>
+            <option value="savings">Копилка (до 16% годовых)</option>
+            <option value="salary">Зарплатный (0 руб./мес.)</option>
+            <option value="premium">Премиум (490 руб./мес.)</option>
+          </select>
+        </div>
+
+        <div class="form-row">
+          <p class="form-label">Валюта счета:</p>
+          <label class="inline-label"><input type="radio" name="currency" value="RUB" checked> Рубли (RUB)</label>
+          <label class="inline-label"><input type="radio" name="currency" value="USD"> Доллары (USD)</label>
+          <label class="inline-label"><input type="radio" name="currency" value="CNY"> Юани (CNY)</label>
+        </div>
+
+        <div class="form-row">
+          <p class="form-label">Дополнительные услуги:</p>
+          <label class="inline-label"><input type="checkbox" name="card"> Выпустить пластиковую карту</label>
+          <label class="inline-label"><input type="checkbox" name="sms"> Подключить SMS-уведомления</label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Данные клиента</legend>
+
+        <div class="form-row">
+          <label for="client-name">ФИО:</label>
+          <input type="text" id="client-name" name="fullname" placeholder="Иванов Иван Иванович" required>
+        </div>
+
+        <div class="form-row">
+          <label for="client-passport">Серия и номер паспорта:</label>
+          <input type="text" id="client-passport" name="passport" placeholder="14 20 123456" required>
+        </div>
+
+        <div class="form-row">
+          <label for="client-phone">Телефон:</label>
+          <input type="tel" id="client-phone" name="phone" placeholder="+7 (999) 123-45-67" required>
+        </div>
+
+        <div class="form-row">
+          <label for="client-email">Электронная почта:</label>
+          <input type="email" id="client-email" name="email" placeholder="example@mail.ru" required>
+        </div>
+
+        <div class="form-row">
+          <label for="client-comment">Комментарий:</label>
+          <textarea id="client-comment" name="comment" rows="3" placeholder="Удобное время звонка или вопросы..."></textarea>
+        </div>
+      </fieldset>
+
+      <button type="submit" id="submit-btn">Отправить заявку</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>© 2026 АО «Банк Север». Все права защищены.</p>
+  </footer>
+</body>
+</html>
